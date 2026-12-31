@@ -1,0 +1,154 @@
+{
+  "Monday Breakfast": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Monday Dinner": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Monday Evening": {
+    "capacity": 6,
+    "experience_target": 1,
+    "experience_priority": 2,
+    "partners": {
+      "4Boston": 3
+    }
+  },
+  "Monday Overnight": {
+    "capacity": 3,
+    "experience_target": 1,
+    "experience_priority": 3
+  },
+  "Tuesday Breakfast": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Tuesday Dinner": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Tuesday Evening": {
+    "capacity": 7,
+    "experience_target": 1,
+    "experience_priority": 2,
+    "partners": {
+      "4Boston": 3
+    }
+  },
+  "Tuesday Overnight": {
+    "capacity": 3,
+    "experience_target": 1,
+    "experience_priority": 3
+  },
+  "Wednesday Breakfast": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Wednesday Dinner": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Wednesday Evening": {
+    "capacity": 6,
+    "experience_target": 1,
+    "experience_priority": 2,
+    "partners": {
+      "4Boston": 3
+    }
+  },
+  "Wednesday Overnight": {
+    "capacity": 3,
+    "experience_target": 1,
+    "experience_priority": 3
+  },
+  "Thursday Breakfast": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Thursday Dinner": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Thursday Evening": {
+    "capacity": 6,
+    "partners": {
+      "HMS/HSDM": 2
+    },
+    "experience_target": 1,
+    "experience_priority": 2
+  },
+  "Thursday Overnight": {
+    "capacity": 3,
+    "experience_target": 1,
+    "experience_priority": 3
+  },
+  "Friday Breakfast": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Friday Dinner": {
+    "capacity": 6,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Friday Evening": {
+    "capacity": 6,
+    "experience_target": 1,
+    "experience_priority": 2
+  },
+  "Friday Overnight": {
+    "capacity": 3,
+    "experience_target": 1,
+    "experience_priority": 3
+  },
+  "Saturday Breakfast": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Saturday Dinner": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Saturday Evening": {
+    "capacity": 5,
+    "experience_target": 1,
+    "experience_priority": 2
+  },
+  "Saturday Overnight": {
+    "capacity": 3,
+    "experience_target": 1,
+    "experience_priority": 3
+  },
+  "Sunday Breakfast": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Sunday Dinner": {
+    "capacity": 7,
+    "experience_target": 2,
+    "experience_priority": 1
+  },
+  "Sunday Evening": {
+    "capacity": 7,
+    "experience_target": 1,
+    "experience_priority": 2
+  },
+  "Sunday Overnight": {
+    "capacity": 3,
+    "experience_target": 1,
+    "experience_priority": 3
+  }
+}

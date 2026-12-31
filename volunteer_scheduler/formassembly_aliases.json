@@ -1,0 +1,1358 @@
+{
+  "1": {
+    "tfa_29": {
+      "shift": "Monday Breakfast",
+      "verified": false
+    },
+    "tfa_30": {
+      "shift": "Monday Dinner",
+      "verified": false
+    },
+    "tfa_31": {
+      "shift": "Monday Evening",
+      "verified": false
+    },
+    "tfa_32": {
+      "shift": "Monday Overnight",
+      "verified": false
+    },
+    "tfa_33": {
+      "shift": "Tuesday Breakfast",
+      "verified": false
+    },
+    "tfa_34": {
+      "shift": "Tuesday Dinner",
+      "verified": false
+    },
+    "tfa_35": {
+      "shift": "Tuesday Evening",
+      "verified": false
+    },
+    "tfa_36": {
+      "shift": "Tuesday Overnight",
+      "verified": false
+    },
+    "tfa_37": {
+      "shift": "Wednesday Breakfast",
+      "verified": false
+    },
+    "tfa_38": {
+      "shift": "Wednesday Dinner",
+      "verified": false
+    },
+    "tfa_39": {
+      "shift": "Wednesday Evening",
+      "verified": false
+    },
+    "tfa_40": {
+      "shift": "Wednesday Overnight",
+      "verified": false
+    },
+    "tfa_41": {
+      "shift": "Thursday Breakfast",
+      "verified": false
+    },
+    "tfa_42": {
+      "shift": "Thursday Dinner",
+      "verified": false
+    },
+    "tfa_43": {
+      "shift": "Thursday Evening",
+      "verified": false
+    },
+    "tfa_44": {
+      "shift": "Thursday Overnight",
+      "verified": false
+    },
+    "tfa_45": {
+      "shift": "Friday Breakfast",
+      "verified": false
+    },
+    "tfa_46": {
+      "shift": "Friday Dinner",
+      "verified": false
+    },
+    "tfa_47": {
+      "shift": "Friday Evening",
+      "verified": false
+    },
+    "tfa_48": {
+      "shift": "Friday Overnight",
+      "verified": false
+    },
+    "tfa_49": {
+      "shift": "Saturday Breakfast",
+      "verified": false
+    },
+    "tfa_50": {
+      "shift": "Saturday Dinner",
+      "verified": false
+    },
+    "tfa_51": {
+      "shift": "Saturday Evening",
+      "verified": false
+    },
+    "tfa_52": {
+      "shift": "Saturday Overnight",
+      "verified": false
+    },
+    "tfa_53": {
+      "shift": "Sunday Breakfast",
+      "verified": false
+    },
+    "tfa_54": {
+      "shift": "Sunday Dinner",
+      "verified": false
+    },
+    "tfa_55": {
+      "shift": "Sunday Evening",
+      "verified": false
+    },
+    "tfa_56": {
+      "shift": "Sunday Overnight",
+      "verified": false
+    },
+    "tfa_548": {
+      "shift": "Monday Breakfast",
+      "verified": true
+    },
+    "tfa_549": {
+      "shift": "Monday Dinner",
+      "verified": true
+    },
+    "tfa_550": {
+      "shift": "Monday Evening",
+      "verified": true
+    },
+    "tfa_551": {
+      "shift": "Monday Overnight",
+      "verified": true
+    },
+    "tfa_552": {
+      "shift": "Tuesday Breakfast",
+      "verified": true
+    },
+    "tfa_553": {
+      "shift": "Tuesday Dinner",
+      "verified": true
+    },
+    "tfa_554": {
+      "shift": "Tuesday Evening",
+      "verified": true
+    },
+    "tfa_555": {
+      "shift": "Tuesday Overnight",
+      "verified": true
+    },
+    "tfa_556": {
+      "shift": "Wednesday Breakfast",
+      "verified": true
+    },
+    "tfa_557": {
+      "shift": "Wednesday Dinner",
+      "verified": true
+    },
+    "tfa_558": {
+      "shift": "Wednesday Evening",
+      "verified": true
+    },
+    "tfa_559": {
+      "shift": "Wednesday Overnight",
+      "verified": true
+    },
+    "tfa_560": {
+      "shift": "Thursday Breakfast",
+      "verified": true
+    },
+    "tfa_561": {
+      "shift": "Thursday Dinner",
+      "verified": true
+    },
+    "tfa_562": {
+      "shift": "Thursday Evening",
+      "verified": true
+    },
+    "tfa_563": {
+      "shift": "Thursday Overnight",
+      "verified": true
+    },
+    "tfa_564": {
+      "shift": "Friday Breakfast",
+      "verified": true
+    },
+    "tfa_565": {
+      "shift": "Friday Dinner",
+      "verified": true
+    },
+    "tfa_566": {
+      "shift": "Friday Evening",
+      "verified": true
+    },
+    "tfa_567": {
+      "shift": "Friday Overnight",
+      "verified": true
+    },
+    "tfa_568": {
+      "shift": "Saturday Breakfast",
+      "verified": true
+    },
+    "tfa_569": {
+      "shift": "Saturday Dinner",
+      "verified": true
+    },
+    "tfa_570": {
+      "shift": "Saturday Evening",
+      "verified": true
+    },
+    "tfa_571": {
+      "shift": "Saturday Overnight",
+      "verified": true
+    },
+    "tfa_572": {
+      "shift": "Sunday Breakfast",
+      "verified": true
+    },
+    "tfa_573": {
+      "shift": "Sunday Dinner",
+      "verified": true
+    },
+    "tfa_574": {
+      "shift": "Sunday Evening",
+      "verified": true
+    },
+    "tfa_575": {
+      "shift": "Sunday Overnight",
+      "verified": true
+    }
+  },
+  "2": {
+    "tfa_58": {
+      "shift": "Monday Breakfast",
+      "verified": false
+    },
+    "tfa_59": {
+      "shift": "Monday Dinner",
+      "verified": false
+    },
+    "tfa_60": {
+      "shift": "Monday Evening",
+      "verified": false
+    },
+    "tfa_61": {
+      "shift": "Monday Overnight",
+      "verified": false
+    },
+    "tfa_62": {
+      "shift": "Tuesday Breakfast",
+      "verified": false
+    },
+    "tfa_63": {
+      "shift": "Tuesday Dinner",
+      "verified": false
+    },
+    "tfa_64": {
+      "shift": "Tuesday Evening",
+      "verified": false
+    },
+    "tfa_65": {
+      "shift": "Tuesday Overnight",
+      "verified": false
+    },
+    "tfa_66": {
+      "shift": "Wednesday Breakfast",
+      "verified": false
+    },
+    "tfa_67": {
+      "shift": "Wednesday Dinner",
+      "verified": false
+    },
+    "tfa_68": {
+      "shift": "Wednesday Evening",
+      "verified": false
+    },
+    "tfa_69": {
+      "shift": "Wednesday Overnight",
+      "verified": false
+    },
+    "tfa_70": {
+      "shift": "Thursday Breakfast",
+      "verified": false
+    },
+    "tfa_71": {
+      "shift": "Thursday Dinner",
+      "verified": false
+    },
+    "tfa_72": {
+      "shift": "Thursday Evening",
+      "verified": false
+    },
+    "tfa_73": {
+      "shift": "Thursday Overnight",
+      "verified": false
+    },
+    "tfa_74": {
+      "shift": "Friday Breakfast",
+      "verified": false
+    },
+    "tfa_75": {
+      "shift": "Friday Dinner",
+      "verified": false
+    },
+    "tfa_76": {
+      "shift": "Friday Evening",
+      "verified": false
+    },
+    "tfa_77": {
+      "shift": "Friday Overnight",
+      "verified": false
+    },
+    "tfa_78": {
+      "shift": "Saturday Breakfast",
+      "verified": false
+    },
+    "tfa_79": {
+      "shift": "Saturday Dinner",
+      "verified": false
+    },
+    "tfa_80": {
+      "shift": "Saturday Evening",
+      "verified": false
+    },
+    "tfa_81": {
+      "shift": "Saturday Overnight",
+      "verified": false
+    },
+    "tfa_82": {
+      "shift": "Sunday Breakfast",
+      "verified": false
+    },
+    "tfa_83": {
+      "shift": "Sunday Dinner",
+      "verified": false
+    },
+    "tfa_84": {
+      "shift": "Sunday Evening",
+      "verified": false
+    },
+    "tfa_85": {
+      "shift": "Sunday Overnight",
+      "verified": false
+    },
+    "tfa_577": {
+      "shift": "Monday Breakfast",
+      "verified": true
+    },
+    "tfa_578": {
+      "shift": "Monday Dinner",
+      "verified": true
+    },
+    "tfa_579": {
+      "shift": "Monday Evening",
+      "verified": true
+    },
+    "tfa_580": {
+      "shift": "Monday Overnight",
+      "verified": true
+    },
+    "tfa_581": {
+      "shift": "Tuesday Breakfast",
+      "verified": true
+    },
+    "tfa_582": {
+      "shift": "Tuesday Dinner",
+      "verified": true
+    },
+    "tfa_583": {
+      "shift": "Tuesday Evening",
+      "verified": true
+    },
+    "tfa_584": {
+      "shift": "Tuesday Overnight",
+      "verified": true
+    },
+    "tfa_585": {
+      "shift": "Wednesday Breakfast",
+      "verified": true
+    },
+    "tfa_586": {
+      "shift": "Wednesday Dinner",
+      "verified": true
+    },
+    "tfa_587": {
+      "shift": "Wednesday Evening",
+      "verified": true
+    },
+    "tfa_588": {
+      "shift": "Wednesday Overnight",
+      "verified": true
+    },
+    "tfa_589": {
+      "shift": "Thursday Breakfast",
+      "verified": true
+    },
+    "tfa_590": {
+      "shift": "Thursday Dinner",
+      "verified": true
+    },
+    "tfa_591": {
+      "shift": "Thursday Evening",
+      "verified": true
+    },
+    "tfa_592": {
+      "shift": "Thursday Overnight",
+      "verified": true
+    },
+    "tfa_593": {
+      "shift": "Friday Breakfast",
+      "verified": true
+    },
+    "tfa_594": {
+      "shift": "Friday Dinner",
+      "verified": true
+    },
+    "tfa_595": {
+      "shift": "Friday Evening",
+      "verified": true
+    },
+    "tfa_596": {
+      "shift": "Friday Overnight",
+      "verified": true
+    },
+    "tfa_597": {
+      "shift": "Saturday Breakfast",
+      "verified": true
+    },
+    "tfa_598": {
+      "shift": "Saturday Dinner",
+      "verified": true
+    },
+    "tfa_599": {
+      "shift": "Saturday Evening",
+      "verified": true
+    },
+    "tfa_600": {
+      "shift": "Saturday Overnight",
+      "verified": true
+    },
+    "tfa_601": {
+      "shift": "Sunday Breakfast",
+      "verified": true
+    },
+    "tfa_602": {
+      "shift": "Sunday Dinner",
+      "verified": true
+    },
+    "tfa_603": {
+      "shift": "Sunday Evening",
+      "verified": true
+    },
+    "tfa_604": {
+      "shift": "Sunday Overnight",
+      "verified": true
+    }
+  },
+  "3": {
+    "tfa_116": {
+      "shift": "Monday Breakfast",
+      "verified": false
+    },
+    "tfa_117": {
+      "shift": "Monday Dinner",
+      "verified": false
+    },
+    "tfa_118": {
+      "shift": "Monday Evening",
+      "verified": false
+    },
+    "tfa_119": {
+      "shift": "Monday Overnight",
+      "verified": false
+    },
+    "tfa_120": {
+      "shift": "Tuesday Breakfast",
+      "verified": false
+    },
+    "tfa_121": {
+      "shift": "Tuesday Dinner",
+      "verified": false
+    },
+    "tfa_122": {
+      "shift": "Tuesday Evening",
+      "verified": false
+    },
+    "tfa_123": {
+      "shift": "Tuesday Overnight",
+      "verified": false
+    },
+    "tfa_124": {
+      "shift": "Wednesday Breakfast",
+      "verified": false
+    },
+    "tfa_125": {
+      "shift": "Wednesday Dinner",
+      "verified": false
+    },
+    "tfa_126": {
+      "shift": "Wednesday Evening",
+      "verified": false
+    },
+    "tfa_127": {
+      "shift": "Wednesday Overnight",
+      "verified": false
+    },
+    "tfa_128": {
+      "shift": "Thursday Breakfast",
+      "verified": false
+    },
+    "tfa_129": {
+      "shift": "Thursday Dinner",
+      "verified": false
+    },
+    "tfa_130": {
+      "shift": "Thursday Evening",
+      "verified": false
+    },
+    "tfa_131": {
+      "shift": "Thursday Overnight",
+      "verified": false
+    },
+    "tfa_132": {
+      "shift": "Friday Breakfast",
+      "verified": false
+    },
+    "tfa_133": {
+      "shift": "Friday Dinner",
+      "verified": false
+    },
+    "tfa_134": {
+      "shift": "Friday Evening",
+      "verified": false
+    },
+    "tfa_135": {
+      "shift": "Friday Overnight",
+      "verified": false
+    },
+    "tfa_136": {
+      "shift": "Saturday Breakfast",
+      "verified": false
+    },
+    "tfa_137": {
+      "shift": "Saturday Dinner",
+      "verified": false
+    },
+    "tfa_138": {
+      "shift": "Saturday Evening",
+      "verified": false
+    },
+    "tfa_139": {
+      "shift": "Saturday Overnight",
+      "verified": false
+    },
+    "tfa_140": {
+      "shift": "Sunday Breakfast",
+      "verified": false
+    },
+    "tfa_141": {
+      "shift": "Sunday Dinner",
+      "verified": false
+    },
+    "tfa_142": {
+      "shift": "Sunday Evening",
+      "verified": false
+    },
+    "tfa_143": {
+      "shift": "Sunday Overnight",
+      "verified": false
+    },
+    "tfa_607": {
+      "shift": "Monday Breakfast",
+      "verified": true
+    },
+    "tfa_608": {
+      "shift": "Monday Dinner",
+      "verified": true
+    },
+    "tfa_609": {
+      "shift": "Monday Evening",
+      "verified": true
+    },
+    "tfa_610": {
+      "shift": "Monday Overnight",
+      "verified": true
+    },
+    "tfa_611": {
+      "shift": "Tuesday Breakfast",
+      "verified": true
+    },
+    "tfa_612": {
+      "shift": "Tuesday Dinner",
+      "verified": true
+    },
+    "tfa_613": {
+      "shift": "Tuesday Evening",
+      "verified": true
+    },
+    "tfa_614": {
+      "shift": "Tuesday Overnight",
+      "verified": true
+    },
+    "tfa_615": {
+      "shift": "Wednesday Breakfast",
+      "verified": true
+    },
+    "tfa_616": {
+      "shift": "Wednesday Dinner",
+      "verified": true
+    },
+    "tfa_617": {
+      "shift": "Wednesday Evening",
+      "verified": true
+    },
+    "tfa_618": {
+      "shift": "Wednesday Overnight",
+      "verified": true
+    },
+    "tfa_619": {
+      "shift": "Thursday Breakfast",
+      "verified": true
+    },
+    "tfa_620": {
+      "shift": "Thursday Dinner",
+      "verified": true
+    },
+    "tfa_621": {
+      "shift": "Thursday Evening",
+      "verified": true
+    },
+    "tfa_622": {
+      "shift": "Thursday Overnight",
+      "verified": true
+    },
+    "tfa_623": {
+      "shift": "Friday Breakfast",
+      "verified": true
+    },
+    "tfa_624": {
+      "shift": "Friday Dinner",
+      "verified": true
+    },
+    "tfa_625": {
+      "shift": "Friday Evening",
+      "verified": true
+    },
+    "tfa_626": {
+      "shift": "Friday Overnight",
+      "verified": true
+    },
+    "tfa_627": {
+      "shift": "Saturday Breakfast",
+      "verified": true
+    },
+    "tfa_628": {
+      "shift": "Saturday Dinner",
+      "verified": true
+    },
+    "tfa_629": {
+      "shift": "Saturday Evening",
+      "verified": true
+    },
+    "tfa_630": {
+      "shift": "Saturday Overnight",
+      "verified": true
+    },
+    "tfa_631": {
+      "shift": "Sunday Breakfast",
+      "verified": true
+    },
+    "tfa_632": {
+      "shift": "Sunday Dinner",
+      "verified": true
+    },
+    "tfa_633": {
+      "shift": "Sunday Evening",
+      "verified": true
+    },
+    "tfa_634": {
+      "shift": "Sunday Overnight",
+      "verified": true
+    }
+  },
+  "4": {
+    "tfa_174": {
+      "shift": "Monday Breakfast",
+      "verified": false
+    },
+    "tfa_175": {
+      "shift": "Monday Dinner",
+      "verified": false
+    },
+    "tfa_176": {
+      "shift": "Monday Evening",
+      "verified": false
+    },
+    "tfa_177": {
+      "shift": "Monday Overnight",
+      "verified": false
+    },
+    "tfa_178": {
+      "shift": "Tuesday Breakfast",
+      "verified": false
+    },
+    "tfa_179": {
+      "shift": "Tuesday Dinner",
+      "verified": false
+    },
+    "tfa_180": {
+      "shift": "Tuesday Evening",
+      "verified": false
+    },
+    "tfa_181": {
+      "shift": "Tuesday Overnight",
+      "verified": false
+    },
+    "tfa_182": {
+      "shift": "Wednesday Breakfast",
+      "verified": false
+    },
+    "tfa_183": {
+      "shift": "Wednesday Dinner",
+      "verified": false
+    },
+    "tfa_184": {
+      "shift": "Wednesday Evening",
+      "verified": false
+    },
+    "tfa_185": {
+      "shift": "Wednesday Overnight",
+      "verified": false
+    },
+    "tfa_186": {
+      "shift": "Thursday Breakfast",
+      "verified": false
+    },
+    "tfa_187": {
+      "shift": "Thursday Dinner",
+      "verified": false
+    },
+    "tfa_188": {
+      "shift": "Thursday Evening",
+      "verified": false
+    },
+    "tfa_189": {
+      "shift": "Thursday Overnight",
+      "verified": false
+    },
+    "tfa_190": {
+      "shift": "Friday Breakfast",
+      "verified": false
+    },
+    "tfa_191": {
+      "shift": "Friday Dinner",
+      "verified": false
+    },
+    "tfa_192": {
+      "shift": "Friday Evening",
+      "verified": false
+    },
+    "tfa_193": {
+      "shift": "Friday Overnight",
+      "verified": false
+    },
+    "tfa_194": {
+      "shift": "Saturday Breakfast",
+      "verified": false
+    },
+    "tfa_195": {
+      "shift": "Saturday Dinner",
+      "verified": false
+    },
+    "tfa_196": {
+      "shift": "Saturday Evening",
+      "verified": false
+    },
+    "tfa_197": {
+      "shift": "Saturday Overnight",
+      "verified": false
+    },
+    "tfa_198": {
+      "shift": "Sunday Breakfast",
+      "verified": false
+    },
+    "tfa_199": {
+      "shift": "Sunday Dinner",
+      "verified": false
+    },
+    "tfa_200": {
+      "shift": "Sunday Evening",
+      "verified": false
+    },
+    "tfa_201": {
+      "shift": "Sunday Overnight",
+      "verified": false
+    },
+    "tfa_636": {
+      "shift": "Monday Breakfast",
+      "verified": true
+    },
+    "tfa_637": {
+      "shift": "Monday Dinner",
+      "verified": true
+    },
+    "tfa_638": {
+      "shift": "Monday Evening",
+      "verified": true
+    },
+    "tfa_639": {
+      "shift": "Monday Overnight",
+      "verified": true
+    },
+    "tfa_640": {
+      "shift": "Tuesday Breakfast",
+      "verified": true
+    },
+    "tfa_641": {
+      "shift": "Tuesday Dinner",
+      "verified": true
+    },
+    "tfa_642": {
+      "shift": "Tuesday Evening",
+      "verified": true
+    },
+    "tfa_643": {
+      "shift": "Tuesday Overnight",
+      "verified": true
+    },
+    "tfa_644": {
+      "shift": "Wednesday Breakfast",
+      "verified": true
+    },
+    "tfa_645": {
+      "shift": "Wednesday Dinner",
+      "verified": true
+    },
+    "tfa_646": {
+      "shift": "Wednesday Evening",
+      "verified": true
+    },
+    "tfa_647": {
+      "shift": "Wednesday Overnight",
+      "verified": true
+    },
+    "tfa_648": {
+      "shift": "Thursday Breakfast",
+      "verified": true
+    },
+    "tfa_649": {
+      "shift": "Thursday Dinner",
+      "verified": true
+    },
+    "tfa_650": {
+      "shift": "Thursday Evening",
+      "verified": true
+    },
+    "tfa_651": {
+      "shift": "Thursday Overnight",
+      "verified": true
+    },
+    "tfa_652": {
+      "shift": "Friday Breakfast",
+      "verified": true
+    },
+    "tfa_653": {
+      "shift": "Friday Dinner",
+      "verified": true
+    },
+    "tfa_654": {
+      "shift": "Friday Evening",
+      "verified": true
+    },
+    "tfa_655": {
+      "shift": "Friday Overnight",
+      "verified": true
+    },
+    "tfa_656": {
+      "shift": "Saturday Breakfast",
+      "verified": true
+    },
+    "tfa_657": {
+      "shift": "Saturday Dinner",
+      "verified": true
+    },
+    "tfa_658": {
+      "shift": "Saturday Evening",
+      "verified": true
+    },
+    "tfa_659": {
+      "shift": "Saturday Overnight",
+      "verified": true
+    },
+    "tfa_660": {
+      "shift": "Sunday Breakfast",
+      "verified": true
+    },
+    "tfa_661": {
+      "shift": "Sunday Dinner",
+      "verified": true
+    },
+    "tfa_662": {
+      "shift": "Sunday Evening",
+      "verified": true
+    },
+    "tfa_663": {
+      "shift": "Sunday Overnight",
+      "verified": true
+    }
+  },
+  "5": {
+    "tfa_232": {
+      "shift": "Monday Breakfast",
+      "verified": false
+    },
+    "tfa_233": {
+      "shift": "Monday Dinner",
+      "verified": false
+    },
+    "tfa_234": {
+      "shift": "Monday Evening",
+      "verified": false
+    },
+    "tfa_235": {
+      "shift": "Monday Overnight",
+      "verified": false
+    },
+    "tfa_236": {
+      "shift": "Tuesday Breakfast",
+      "verified": false
+    },
+    "tfa_237": {
+      "shift": "Tuesday Dinner",
+      "verified": false
+    },
+    "tfa_238": {
+      "shift": "Tuesday Evening",
+      "verified": false
+    },
+    "tfa_239": {
+      "shift": "Tuesday Overnight",
+      "verified": false
+    },
+    "tfa_240": {
+      "shift": "Wednesday Breakfast",
+      "verified": false
+    },
+    "tfa_241": {
+      "shift": "Wednesday Dinner",
+      "verified": false
+    },
+    "tfa_242": {
+      "shift": "Wednesday Evening",
+      "verified": false
+    },
+    "tfa_243": {
+      "shift": "Wednesday Overnight",
+      "verified": false
+    },
+    "tfa_244": {
+      "shift": "Thursday Breakfast",
+      "verified": false
+    },
+    "tfa_245": {
+      "shift": "Thursday Dinner",
+      "verified": false
+    },
+    "tfa_246": {
+      "shift": "Thursday Evening",
+      "verified": false
+    },
+    "tfa_247": {
+      "shift": "Thursday Overnight",
+      "verified": false
+    },
+    "tfa_248": {
+      "shift": "Friday Breakfast",
+      "verified": false
+    },
+    "tfa_249": {
+      "shift": "Friday Dinner",
+      "verified": false
+    },
+    "tfa_250": {
+      "shift": "Friday Evening",
+      "verified": false
+    },
+    "tfa_251": {
+      "shift": "Friday Overnight",
+      "verified": false
+    },
+    "tfa_252": {
+      "shift": "Saturday Breakfast",
+      "verified": false
+    },
+    "tfa_253": {
+      "shift": "Saturday Dinner",
+      "verified": false
+    },
+    "tfa_254": {
+      "shift": "Saturday Evening",
+      "verified": false
+    },
+    "tfa_255": {
+      "shift": "Saturday Overnight",
+      "verified": false
+    },
+    "tfa_256": {
+      "shift": "Sunday Breakfast",
+      "verified": false
+    },
+    "tfa_257": {
+      "shift": "Sunday Dinner",
+      "verified": false
+    },
+    "tfa_258": {
+      "shift": "Sunday Evening",
+      "verified": false
+    },
+    "tfa_259": {
+      "shift": "Sunday Overnight",
+      "verified": false
+    },
+    "tfa_666": {
+      "shift": "Monday Breakfast",
+      "verified": true
+    },
+    "tfa_667": {
+      "shift": "Monday Dinner",
+      "verified": true
+    },
+    "tfa_668": {
+      "shift": "Monday Evening",
+      "verified": true
+    },
+    "tfa_669": {
+      "shift": "Monday Overnight",
+      "verified": true
+    },
+    "tfa_670": {
+      "shift": "Tuesday Breakfast",
+      "verified": true
+    },
+    "tfa_671": {
+      "shift": "Tuesday Dinner",
+      "verified": true
+    },
+    "tfa_672": {
+      "shift": "Tuesday Evening",
+      "verified": true
+    },
+    "tfa_673": {
+      "shift": "Tuesday Overnight",
+      "verified": true
+    },
+    "tfa_674": {
+      "shift": "Wednesday Breakfast",
+      "verified": true
+    },
+    "tfa_675": {
+      "shift": "Wednesday Dinner",
+      "verified": true
+    },
+    "tfa_676": {
+      "shift": "Wednesday Evening",
+      "verified": true
+    },
+    "tfa_677": {
+      "shift": "Wednesday Overnight",
+      "verified": true
+    },
+    "tfa_678": {
+      "shift": "Thursday Breakfast",
+      "verified": true
+    },
+    "tfa_679": {
+      "shift": "Thursday Dinner",
+      "verified": true
+    },
+    "tfa_680": {
+      "shift": "Thursday Evening",
+      "verified": true
+    },
+    "tfa_681": {
+      "shift": "Thursday Overnight",
+      "verified": true
+    },
+    "tfa_682": {
+      "shift": "Friday Breakfast",
+      "verified": true
+    },
+    "tfa_683": {
+      "shift": "Friday Dinner",
+      "verified": true
+    },
+    "tfa_684": {
+      "shift": "Friday Evening",
+      "verified": true
+    },
+    "tfa_685": {
+      "shift": "Friday Overnight",
+      "verified": true
+    },
+    "tfa_686": {
+      "shift": "Saturday Breakfast",
+      "verified": true
+    },
+    "tfa_687": {
+      "shift": "Saturday Dinner",
+      "verified": true
+    },
+    "tfa_688": {
+      "shift": "Saturday Evening",
+      "verified": true
+    },
+    "tfa_689": {
+      "shift": "Saturday Overnight",
+      "verified": true
+    },
+    "tfa_690": {
+      "shift": "Sunday Breakfast",
+      "verified": true
+    },
+    "tfa_691": {
+      "shift": "Sunday Dinner",
+      "verified": true
+    },
+    "tfa_692": {
+      "shift": "Sunday Evening",
+      "verified": true
+    },
+    "tfa_693": {
+      "shift": "Sunday Overnight",
+      "verified": true
+    }
+  },
+  "6": {
+    "tfa_290": {
+      "shift": "Monday Breakfast",
+      "verified": false
+    },
+    "tfa_291": {
+      "shift": "Monday Dinner",
+      "verified": false
+    },
+    "tfa_292": {
+      "shift": "Monday Evening",
+      "verified": false
+    },
+    "tfa_293": {
+      "shift": "Monday Overnight",
+      "verified": false
+    },
+    "tfa_294": {
+      "shift": "Tuesday Breakfast",
+      "verified": false
+    },
+    "tfa_295": {
+      "shift": "Tuesday Dinner",
+      "verified": false
+    },
+    "tfa_296": {
+      "shift": "Tuesday Evening",
+      "verified": false
+    },
+    "tfa_297": {
+      "shift": "Tuesday Overnight",
+      "verified": false
+    },
+    "tfa_298": {
+      "shift": "Wednesday Breakfast",
+      "verified": false
+    },
+    "tfa_299": {
+      "shift": "Wednesday Dinner",
+      "verified": false
+    },
+    "tfa_300": {
+      "shift": "Wednesday Evening",
+      "verified": false
+    },
+    "tfa_301": {
+      "shift": "Wednesday Overnight",
+      "verified": false
+    },
+    "tfa_302": {
+      "shift": "Thursday Breakfast",
+      "verified": false
+    },
+    "tfa_303": {
+      "shift": "Thursday Dinner",
+      "verified": false
+    },
+    "tfa_304": {
+      "shift": "Thursday Evening",
+      "verified": false
+    },
+    "tfa_305": {
+      "shift": "Thursday Overnight",
+      "verified": false
+    },
+    "tfa_306": {
+      "shift": "Friday Breakfast",
+      "verified": false
+    },
+    "tfa_307": {
+      "shift": "Friday Dinner",
+      "verified": false
+    },
+    "tfa_308": {
+      "shift": "Friday Evening",
+      "verified": false
+    },
+    "tfa_309": {
+      "shift": "Friday Overnight",
+      "verified": false
+    },
+    "tfa_310": {
+      "shift": "Saturday Breakfast",
+      "verified": false
+    },
+    "tfa_311": {
+      "shift": "Saturday Dinner",
+      "verified": false
+    },
+    "tfa_312": {
+      "shift": "Saturday Evening",
+      "verified": false
+    },
+    "tfa_313": {
+      "shift": "Saturday Overnight",
+      "verified": false
+    },
+    "tfa_314": {
+      "shift": "Sunday Breakfast",
+      "verified": false
+    },
+    "tfa_315": {
+      "shift": "Sunday Dinner",
+      "verified": false
+    },
+    "tfa_316": {
+      "shift": "Sunday Evening",
+      "verified": false
+    },
+    "tfa_317": {
+      "shift": "Sunday Overnight",
+      "verified": false
+    },
+    "tfa_695": {
+      "shift": "Monday Breakfast",
+      "verified": true
+    },
+    "tfa_696": {
+      "shift": "Monday Dinner",
+      "verified": true
+    },
+    "tfa_697": {
+      "shift": "Monday Evening",
+      "verified": true
+    },
+    "tfa_698": {
+      "shift": "Monday Overnight",
+      "verified": true
+    },
+    "tfa_699": {
+      "shift": "Tuesday Breakfast",
+      "verified": true
+    },
+    "tfa_700": {
+      "shift": "Tuesday Dinner",
+      "verified": true
+    },
+    "tfa_701": {
+      "shift": "Tuesday Evening",
+      "verified": true
+    },
+    "tfa_702": {
+      "shift": "Tuesday Overnight",
+      "verified": true
+    },
+    "tfa_703": {
+      "shift": "Wednesday Breakfast",
+      "verified": true
+    },
+    "tfa_704": {
+      "shift": "Wednesday Dinner",
+      "verified": true
+    },
+    "tfa_705": {
+      "shift": "Wednesday Evening",
+      "verified": true
+    },
+    "tfa_706": {
+      "shift": "Wednesday Overnight",
+      "verified": true
+    },
+    "tfa_707": {
+      "shift": "Thursday Breakfast",
+      "verified": true
+    },
+    "tfa_708": {
+      "shift": "Thursday Dinner",
+      "verified": true
+    },
+    "tfa_709": {
+      "shift": "Thursday Evening",
+      "verified": true
+    },
+    "tfa_710": {
+      "shift": "Thursday Overnight",
+      "verified": true
+    },
+    "tfa_711": {
+      "shift": "Friday Breakfast",
+      "verified": true
+    },
+    "tfa_712": {
+      "shift": "Friday Dinner",
+      "verified": true
+    },
+    "tfa_713": {
+      "shift": "Friday Evening",
+      "verified": true
+    },
+    "tfa_714": {
+      "shift": "Friday Overnight",
+      "verified": true
+    },
+    "tfa_715": {
+      "shift": "Saturday Breakfast",
+      "verified": true
+    },
+    "tfa_716": {
+      "shift": "Saturday Dinner",
+      "verified": true
+    },
+    "tfa_717": {
+      "shift": "Saturday Evening",
+      "verified": true
+    },
+    "tfa_718": {
+      "shift": "Saturday Overnight",
+      "verified": true
+    },
+    "tfa_719": {
+      "shift": "Sunday Breakfast",
+      "verified": true
+    },
+    "tfa_720": {
+      "shift": "Sunday Dinner",
+      "verified": true
+    },
+    "tfa_721": {
+      "shift": "Sunday Evening",
+      "verified": true
+    },
+    "tfa_722": {
+      "shift": "Sunday Overnight",
+      "verified": true
+    }
+  }
+}
